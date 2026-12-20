@@ -54,8 +54,6 @@ Need help getting compliant? **[Book a free 15-min diagnostic →](mailto:nichol
 
 Need custom development, SLA guarantees, or white-label deployment?
 
-- **Pro:** £79/mo — Full MCP suite + EU AI Act tracking
-- **Enterprise:** £499/mo — Custom dev + SLA + Dedicated support
 
 [View Pricing →](https://councilof.ai/payg) | [Contact Sales →](mailto:sales@meok.ai)
 
