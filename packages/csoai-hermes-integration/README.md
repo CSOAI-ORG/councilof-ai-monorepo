@@ -126,7 +126,6 @@ Production deployments should back this with a KMS via `SOV_GOVERNANCE_KMS`.
 ## Pricing (planned)
 
 - **Developer** — Free. Hermes core + basic SOV scoring + audit trail.
-- **Pro** — £499/mo. Full governance suite, C2PA signing, audit retention.
 - **Enterprise** — £4,950/yr. Custom frameworks, SSO, on-prem, KMS-backed keys.
 
 (Numbers are placeholders pending real customer validation.)
